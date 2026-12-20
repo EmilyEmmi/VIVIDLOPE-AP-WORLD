@@ -26,9 +26,21 @@ This only needs to be done once. It can be used to play any multiworld with VIVI
 
 ## Connecting to the Multiserver
 
+(note: If you're playing on Linux, see [here](#connecting-to-the-multiserver-linux))
+
 1. Launch the modded version of VIVIDLOPE. Verify that you see "AP [version number]" on the title screen. If not, follow the instructions above to install the mod.
 2. In the main menu, select the Archipelago option. Fill in the IP, port number, password (if applicable), and slot name. To change one of the values, press the Confirm button and type in the window that appears. You may need to exit full screen to see the pop-up window.
 3. Once you've filled out all of the information, select "Connect". You should either load into the Pal Select menu or immediately into a save file.
+
+## Connecting to the Multiserver (Linux)
+
+These instructions are for Linux users specifically, but can also be used if you're struggling to connect on other systems.
+
+1. In the Archipelago Launcher, open the "VIVIDLOPE Proxy". This should open a text client. Connect to the multiworld using the IP, port, password, and your slot name.
+2. Once you're connected, run the /proxy command. You may enter a port number, otherwise 38281 will be used as the default. Make sure you see the message "You should now be able to connect to localhost:[port] in game"
+3. Launch the modded version of VIVIDLOPE. Verify that you see "AP [version number]" on the title screen. If not, follow the instructions above to install the mod.
+4. In the main menu, select the Archipelago option. Use "localhost" for the IP and the port number you used for the proxy, as well as your slot name (the password doesn't matter). To change one of the values, press the Confirm button and type in the window that appears. You may need to exit full screen to see the pop-up window.
+5. Once you've filled out all of the information, select "Connect". You should either load into the Pal Select menu or immediately into a save file.
 
 ## Other notes
 

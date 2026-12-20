@@ -32,3 +32,5 @@ You will get a popup message when you receive/send an item. Note that some popup
 ## Credits
 This apworld was developed by me (EmilyEmmi) and redpenguiin. Hanna/Murioz commissioned me and came up with the design for this randomizer, and also made the graphic of the Archipelago logo used in shops.
 The VIVIDLOPE AP mod was developed by me (EmilyEmmi), with Vintagix generously giving me permission to use the in-game DELTARUNE client as a basis for Archipelago support.
+
+Proxy for Linux users ripped (with permission) from the DELTARUNE AP client by Tenebrosful.
